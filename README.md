@@ -2,7 +2,7 @@
   <img src="./assets/title.webp" width="100%" alt="back on me，Rhein 的年度创作短片。粉色手写片名的两条细线汇入眼睛上的追踪框。">
 </p>
 
-我花了一年学怎么跟 AI 提要求。轮到改自己的片子，我把写好的两行意见又删了。
+我的 2026 年度代码视频创作总结。用 Python、OpenCV 和 FFmpeg，把这一年剪进两次输入。学了一年怎么向 AI 提要求，最后删掉两行术语，开口就要 200 分。
 
 <p align="center">
   <img src="./assets/preview-15s.webp" width="100%" alt="15 秒静音循环精剪。采访画面分成九格，xQc 的口令变成鼠标选区，最后在 Codex 里删掉修改意见，改口要 200 分。">
@@ -13,11 +13,13 @@
   <a href="https://github.com/Lee-study154/back-on-me/releases/download/v1.0.0/Back-on-Me-4K60.mp4"><strong>下载 4K60 正片</strong></a>　·　01:54　·　1.66 GB
 </p>
 
+[15 秒 MP4 原文件](media/Back-on-Me-15s.mp4)　·　[4K 封面](media/Back-on-Me-Cover.png)　·　[剪辑工具包](toolkit/README.md)　·　[风格卡](styles/README.md)
+
 ## 从一个词到一群鼠标
 
 xQc 说到 *swarming*，鼠标正好选中这个词。选区里跑出一群指针，五枚去拖素材，一枚去拉对比度。等它们都落下，剪辑台上就有了一条时间线。
 
-[下载练习包](https://github.com/Lee-study154/back-on-me/archive/refs/heads/codex/release.zip)，解压后用浏览器打开 [examples/swarm.html](examples/swarm.html)。按空格暂停，用方向键逐拍走。试着停在第四拍，看看哪些指针已经落轨，哪些还在空中。改一下 BPM，再看一次。
+[下载轻量工具包](https://github.com/Lee-study154/back-on-me/raw/refs/heads/codex/release/toolkit/Back-on-Me-Tools.zip)，解压后用浏览器打开 [back-on-me/examples/swarm.html](examples/swarm.html)。按空格暂停，用方向键逐拍走。试着停在第四拍，看看哪些指针已经落轨，哪些还在空中。改一下 BPM，再看一次。
 
 ## 从二十站到十二个月
 
@@ -47,11 +49,11 @@ xQc 说到 *swarming*，鼠标正好选中这个词。选区里跑出一群指�
 
 ### 把这一镜换成自己的
 
-把解压后的文件夹命名为 `back-on-me`，放进 Codex 的技能目录。新会话中可以直接指定[一张风格卡](styles/README.md)。
+将工具包中的 `back-on-me` 文件夹放进 Codex 的技能目录。新会话中可以直接指定[一张风格卡](styles/README.md)。
 
 > $back-on-me 只用 06。剪一段 12 秒的印刷厂采访。说到“校样”时，四个工位依次亮起。保留两次换气，最后只剩一张印错的纸。
 
-给自己的音乐标拍点，在仓库根目录运行下面的命令即可。需要 Python 3.9 或更高版本。
+给自己的音乐标拍点，在 `back-on-me` 目录运行下面的命令即可。需要 Python 3.9 或更高版本。
 
 ```sh
 python3 scripts/cue.py grid \
