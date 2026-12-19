@@ -1,0 +1,4 @@
+interface:
+  display_name: "Back on Me"
+  short_description: "独立选用八种剪辑风格，为新素材编排镜头、转场、声音和拍点"
+  default_prompt: "用 $back-on-me 为我的素材挑一种风格，按音乐排出动作、转场和声音落点。"
