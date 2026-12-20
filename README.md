@@ -2,9 +2,7 @@
   <img src="./assets/title.webp" width="100%" alt="back on me，Rhein 的年度创作短片。粉色手写片名的两条细线汇入眼睛上的追踪框。">
 </p>
 
-《Back on me》是我的 2026 年度代码视频创作总结。年初，我还在琢磨怎么把每一步都交代给 Agent。听到 xQc 喊出「Swarm」，再看到土豆姐的「许愿式」Prompt，我才发现，随着模型一轮轮迭代，自己给 AI 的指令也越写越短了。
-
-我把这种变化剪进了片头和片尾的两次输入。全片的剪辑与动效都由代码驱动。我用 Python 和 OpenCV 编排鼠标蜂群，让文字跟着人声落下，再用 Three.js 预演三维运镜、GLSL 模拟屏幕微距。胶片闪烁与程序化音效逐帧对齐，最后由 FFmpeg 合成输出。
+2026 年度代码总结视频《Back on me》的灵感来自 xQc 的一句「Swarm」和土豆姐的「许愿式」Prompt。全片以代码驱动剪辑与动效，结合 Python、OpenCV、Three.js、GLSL 和 FFmpeg，尝试了鼠标蜂群、三维运镜、屏幕微距、胶片模拟、动态排版与程序化音效等表现形式，记录这一年技术更迭下的创作体验与个人感受。
 
 <p align="center">
   <img src="./assets/preview-23s.webp" width="100%" alt="23 秒静音循环预览。代码符号打开取景框，黄仁勋讲完三句话，采访画面分成九格，xQc 的口令变成鼠标选区，最后在 Codex 里删掉修改意见，改口要 200 分。">
